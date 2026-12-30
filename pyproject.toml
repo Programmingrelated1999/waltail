@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Tool that tail PostgreSQL's write-ahead log and replicate changes into an analytics store in real time."
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "psycopg2-binary>=2.9.13",
+]
 
 [project.scripts]
 waltail = "waltail:main"
